@@ -1,12 +1,6 @@
 :root {
-  --color-1color: #102040;
-  --color-2color: #0F2F59;
-  --color-3color: #3B668C;
-  --color-4color: #8C8074;
-  --color-5color: #0B274B;
   --color-text: #ffffff;
   --color-2text: #D9D9D9;
-  --color-3text: #96B3D9;
   --font-title: "Poppins", sans-serif;
   --font-text: "Nunito", sans-serif;
   --fs-title: 48px;
@@ -18,10 +12,46 @@
   --fs-small: 14px;
 }
 
+.blue-theme{
+  --color-1color: #102040;
+  --color-2color: #0F2F59;
+  --color-3color: #3B668C;
+  --color-4color: #8C8074;
+  --color-5color: #0B274B;
+  --color-6color: #728C3B;
+  --color-3text: #96B3D9;
+}
+
+.green-theme {
+  --color-1color: #728C3B;
+  --color-2color: #717340;
+  --color-3color: #73694C;
+  --color-4color: #A68A7B;
+  --color-5color: #5A5C33;
+  --color-6color: #F27405;
+  --color-3text: #fff;
+}
+
+.red-theme {
+  --color-1color: #BF4904;
+  --color-2color: #F27405;
+  --color-3color: #F29F05;
+  --color-4color: #F0D37B;
+  --color-5color: #CF6202;
+  --color-6color: #0F2F59;
+  --color-3text: #fff;
+}
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box; 
+}
+
+button{
+  border: none;
+  outline: none;
+  cursor: pointer;
 }
 
 body{
@@ -32,7 +62,7 @@ body{
 }
 
 input{
-    background-color: #0F2F59;
+    background-color: var(--color-2color);
     outline: none;
     border: none;
     color: #ffffff;
@@ -51,7 +81,7 @@ input:focus, textarea:focus{
 }
 
 textarea{
-    background-color: #0F2F59;
+    background-color: var(--color-2color);
     outline: none;
     border: none;
     color: #ffffff;
@@ -95,17 +125,27 @@ header{
     position: sticky;
     top: 0;
     z-index: 1;
-}
+} 
 
 nav ul{
     list-style: none;
     display: flex;
-    gap: 72px;
+    gap: 51px;
     max-width: 600px;
 }
 
+nav button{
+  background-color: var(--color-6color);
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  position: absolute;
+  top: 35px;   
+  right: 50px; 
+}
+
 nav a:hover:not(.active) {
-    color: var(--color-3color);
+    color: var(--color-4color);
 }
 
 .higlighted{
@@ -133,15 +173,15 @@ nav a:hover:not(.active) {
 .HeroBox{
     background-color: var(--color-3color);
     display: flex;
-    justify-content: space-between;
     align-items: center;
     max-width: 1300px;
     margin: 0 auto;
     width: 100%;   
+    gap: 20px;
 }
 
 .HeroInfo{
-    padding: 65px 94px 81px 0;
+    padding: 50px;
 }
 
 .HeroInfo h2{
@@ -199,7 +239,7 @@ nav a:hover:not(.active) {
 
 .anContainer{
     background-color: var(--color-5color);
-    padding: 87px 198px;
+    padding: 87px 0;
 }
 
 .center{
@@ -367,11 +407,11 @@ footer{
 }
 
 @media (max-width: 1024px) {
-    header {
-        flex-direction: column;
-        gap: 20px;
-        padding: 20px 40px;
-    }
+  header {
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px 40px;
+  }
 
   nav ul {
     width: 100%;
@@ -419,15 +459,6 @@ footer{
   }
 }   
 
-@media (max-width: 950px){
-
-    .anContainer{
-        padding: 87px 100px;
-    }
-
-}
-
-
 @media (max-width: 768px) {
   header {
     padding: 20px;
@@ -462,11 +493,16 @@ footer{
   }
 
   .anContainer {
-    padding: 50px 30px;
+    padding: 50px 20px;
   }
 
   .contact-form {
     width: 400px;
+  }
+
+  nav button{
+    top: 20px;
+    right: 20px;
   }
 }
 

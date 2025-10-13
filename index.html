@@ -6,7 +6,7 @@
     <title>Uzar Keneshbekov / Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="blue-theme">
     <header>
         <div class="logo"><a class="scroll-link" href="#Home"><span class="higlighted">Uzar Keneshbekov</span> / Portfolio</a></div>
         <nav>
@@ -16,6 +16,7 @@
                 <li><a class="scroll-link" href="#TechStack">Tech Stack</a></li>
                 <li><a class="scroll-link" href="#Projects">Projects</a></li>
                 <li><a class="scroll-link" href="#Contact">Contact</a></li>
+                <li><button id="themeToggle"></button></li>
             </ul>
         </nav>
     </header> 
@@ -25,9 +26,9 @@
             <div class="HeroBox">
                 <img src="./img/Avatar Image.png" alt="Selfie">
                 <div class="HeroInfo">
-                    <h2>Hello, <br> My name is <br> Uzar Keneshbekov <br> I’m frontend developer </h2>
-                    <button class="BtnStyle" onclick="navToProjects()">See Projects</button>
-                </div>
+                    <h2 id="greeting">Hello, <br> My name is <br> Uzar Keneshbekov <br> I’m frontend developer </h2>
+                    <button class="BtnStyle" id="askName">Intoroduce yourself</button>
+                </div>  
             </div>
         </section>
         <div class="bigSpace"></div>
